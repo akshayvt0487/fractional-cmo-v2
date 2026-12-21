@@ -3,6 +3,7 @@ import { blogPosts } from '@/data/blogPosts';
 
 import { Card, CardContent } from "@/components/ui/card";
 import Image from "next/image";
+import Link from "next/link";
 
 import Header from "@/components/ui/header";
 import BreadcrumbNavigation from "@/components/BreadcrumbNavigation";
@@ -130,7 +131,7 @@ const NDISSoftwareSaaSLeadGeneration = () => {
                 NDIS Software SaaS Lead Generation: Convert Prospects into Customers
               </h1>
               <div className="flex items-center gap-4 text-muted-foreground mb-6">
-                <span>By Basheer Padanna</span>
+                <span>By <Link href="/" className="text-primary hover:underline">Basheer Padanna, Fractional CMO</Link></span>
                 <span>•</span>
                 <span>January 20, 2024</span>
                 <span>•</span>
