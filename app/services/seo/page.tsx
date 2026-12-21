@@ -134,7 +134,7 @@ export default function SeoPage() {
       />
       <ServiceLayout data={data} serviceSlug="seo">
         <p className="text-lg text-muted-foreground">
-          SEO and paid advertising work together to maximise your search engine real estate and overall marketing effectiveness—a balance often coordinated by a <Link href="/" className="text-primary font-semibold hover:underline">Fractional CMO</Link> overseeing the full channel mix.
+          SEO and paid advertising work together to maximise your search engine real estate and overall marketing effectiveness, a balance often coordinated by a <Link href="/" className="text-primary font-semibold hover:underline">Fractional CMO</Link> overseeing the full channel mix.
         </p>
       </ServiceLayout>
     </>
