@@ -233,7 +233,7 @@ const WhatIsFractionalCMO = () => {
 
       <h2>Getting Started with a Fractional CMO</h2>
       <p>
-        Under the guidance of <Link href="/about" className="text-primary font-semibold hover:underline">Basheer Padanna</Link>, the typical engagement begins with a comprehensive marketing audit and strategy development phase, followed by implementation support and ongoing optimisation.
+        Under the guidance of <Link href="/" className="text-primary font-semibold hover:underline">Basheer Padanna</Link>, the typical engagement begins with a comprehensive marketing audit and strategy development phase, followed by implementation support and ongoing optimisation.
       </p>
 
       <p>
