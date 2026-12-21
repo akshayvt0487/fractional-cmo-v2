@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import SocialShareButton from '@/components/SocialShareButton';
 import Image from 'next/image';
+import Link from 'next/link';
 
 interface BlogPostLayoutProps {
   title: string;
@@ -48,7 +49,13 @@ const BlogPostLayout: React.FC<BlogPostLayoutProps> = ({
         <div className="flex flex-wrap items-center gap-6 text-gray-600 mb-8">
           <div className="flex items-center gap-2">
             <User className="h-4 w-4" />
-            <span className="font-medium">{author}</span>
+            {author === 'Basheer Padanna' ? (
+              <span className="font-medium">
+                By <Link href="/" className="text-primary hover:underline">Basheer Padanna, Fractional CMO</Link>
+              </span>
+            ) : (
+              <span className="font-medium">{author}</span>
+            )}
           </div>
           <div className="flex items-center gap-2">
             <Calendar className="h-4 w-4" />
